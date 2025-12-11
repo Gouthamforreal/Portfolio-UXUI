@@ -60,16 +60,6 @@ export default function About() {
                 </ul>
               </div>
 
-              <div className="pt-8">
-                <a 
-                  href="/resume.pdf" 
-                  download="Goutham_Rajasekaran_Resume.pdf"
-                  className="inline-flex items-center gap-3 border border-primary px-8 py-4 rounded-full text-primary hover:bg-primary hover:text-background transition-all duration-300 group"
-                >
-                  <Download className="w-4 h-4" />
-                  Download CV
-                </a>
-              </div>
             </motion.div>
           </div>
         </div>
