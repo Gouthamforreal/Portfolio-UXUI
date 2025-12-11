@@ -10,11 +10,11 @@ interface ProjectsGalleryProps {
 export default function ProjectsGallery({ projects }: ProjectsGalleryProps) {
   return (
     <section className="px-4 md:px-12 py-24 md:py-32 bg-background relative z-10">
-      <div className="flex justify-between items-end mb-16 md:mb-32 px-2">
-        <h2 className="text-4xl md:text-7xl font-display text-primary uppercase tracking-tighter">Selected Work</h2>
-        <span className="hidden md:inline-block text-muted-foreground font-mono text-sm">
-          (2023 — 2024)
-        </span>
+      {/* Removed the header section as per request to replace 'Selected Work' with the Philosophy scroll section */}
+      {/* We can keep a subtle divider or smaller label if needed, or just let the work speak for itself */}
+      <div className="mb-16 md:mb-24 flex justify-between items-end px-2 border-b border-border/20 pb-8">
+         <span className="text-sm font-mono uppercase tracking-widest text-muted-foreground">Featured Projects</span>
+         <span className="text-sm font-mono uppercase tracking-widest text-muted-foreground">(2023 — 2024)</span>
       </div>
       
       {/* Editorial Grid Layout */}

@@ -52,7 +52,7 @@ export default function Hero() {
         <motion.div variants={item} className="mt-16 md:mt-24 max-w-xl flex flex-col gap-8">
            <div className="w-12 h-[1px] bg-primary/50"></div>
            <p className="text-lg md:text-xl text-muted-foreground font-light leading-relaxed max-w-sm">
-            Alex Morgan is a multidisciplinary designer focused on creating digital experiences that resonate through clarity and emotion.
+            Goutham Rajasekaran is a multidisciplinary designer focused on creating digital experiences that resonate through clarity and emotion.
           </p>
         </motion.div>
       </motion.div>

@@ -26,7 +26,7 @@ export default function Nav() {
       scrolled ? "mix-blend-difference py-4" : "mix-blend-normal bg-gradient-to-b from-background/50 to-transparent backdrop-blur-sm"
     )}>
       <Link href="/" className="text-xl md:text-2xl font-display font-bold tracking-tighter hover:opacity-70 transition-opacity text-primary">
-        AM.
+        Goutham
       </Link>
 
       <div className="flex gap-8 md:gap-12">

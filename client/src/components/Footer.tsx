@@ -10,10 +10,10 @@ export default function Footer() {
             <span className="text-accent italic">together.</span>
           </h2>
           <a 
-            href="mailto:hello@alexmorgan.design" 
+            href="mailto:hello@goutham.design" 
             className="inline-flex items-center gap-2 text-xl md:text-2xl text-muted-foreground hover:text-primary transition-colors border-b border-transparent hover:border-primary pb-1"
           >
-            hello@alexmorgan.design
+            hello@goutham.design
             <ArrowUpRight className="w-5 h-5" />
           </a>
         </div>
@@ -24,7 +24,7 @@ export default function Footer() {
             <a href="#" className="hover:text-primary transition-colors">LinkedIn</a>
             <a href="#" className="hover:text-primary transition-colors">Instagram</a>
           </div>
-          <p>© 2024 Alex Morgan. All rights reserved.</p>
+          <p>© 2024 Goutham Rajasekaran. All rights reserved.</p>
         </div>
       </div>
     </footer>
