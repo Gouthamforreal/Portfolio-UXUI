@@ -11,7 +11,6 @@ export default function Philosophy() {
   const words = [
     { text: "I think about", highlight: false },
     { text: "Return on Investment,", highlight: true },
-    { text: "Conversions,", highlight: true },
     { text: "Vivid Solutions", highlight: true },
     { text: "and", highlight: false },
     { text: "User Experience", highlight: true }

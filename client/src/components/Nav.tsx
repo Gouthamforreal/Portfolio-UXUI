@@ -14,10 +14,18 @@ export default function Nav() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  const handleContactClick = (e: React.MouseEvent) => {
+    e.preventDefault();
+    const footer = document.getElementById('contact');
+    if (footer) {
+      footer.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   const links = [
     { href: "/", label: "Work" },
     { href: "/about", label: "About" },
-    { href: "/contact", label: "Contact" },
+    { href: "#contact", label: "Contact", onClick: handleContactClick },
   ];
 
   return (
@@ -26,21 +34,34 @@ export default function Nav() {
       scrolled ? "mix-blend-difference py-4" : "mix-blend-normal bg-gradient-to-b from-background/50 to-transparent backdrop-blur-sm"
     )}>
       <Link href="/" className="text-xl md:text-2xl font-display font-bold tracking-tighter hover:opacity-70 transition-opacity text-primary">
-        Goutham
+        Goutham Rajasekaran
       </Link>
 
       <div className="flex gap-8 md:gap-12">
         {links.map((link) => (
-          <Link 
-            key={link.href} 
-            href={link.href}
-            className={cn(
-              "text-xs md:text-sm font-mono tracking-widest uppercase transition-all duration-300 relative group text-primary",
-              location === link.href ? "opacity-100" : "opacity-60 hover:opacity-100"
-            )}
-          >
-            {link.label}
-          </Link>
+          link.onClick ? (
+            <a
+              key={link.href}
+              href={link.href}
+              onClick={link.onClick}
+              className={cn(
+                "text-xs md:text-sm font-mono tracking-widest uppercase transition-all duration-300 relative group text-primary opacity-60 hover:opacity-100 cursor-pointer"
+              )}
+            >
+              {link.label}
+            </a>
+          ) : (
+            <Link 
+              key={link.href} 
+              href={link.href}
+              className={cn(
+                "text-xs md:text-sm font-mono tracking-widest uppercase transition-all duration-300 relative group text-primary",
+                location === link.href ? "opacity-100" : "opacity-60 hover:opacity-100"
+              )}
+            >
+              {link.label}
+            </Link>
+          )
         ))}
       </div>
     </nav>

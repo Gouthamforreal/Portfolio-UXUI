@@ -1,17 +1,18 @@
 import Layout from "@/components/Layout";
 import Hero from "@/components/Hero";
-import ProjectsGallery from "@/components/ProjectsGallery";
 import Philosophy from "@/components/Philosophy";
+import Approach from "@/components/Approach";
 import Services from "@/components/Services";
-import { projects } from "@/data/projects";
+import Skills from "@/components/Skills";
 
 export default function Home() {
   return (
     <Layout>
       <Hero />
       <Philosophy />
+      <Approach />
       <Services />
-      <ProjectsGallery projects={projects} />
+      <Skills />
     </Layout>
   );
 }

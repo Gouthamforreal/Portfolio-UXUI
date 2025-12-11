@@ -7,14 +7,12 @@ import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 import ProjectPage from "@/pages/project";
 import About from "@/pages/about";
-import Contact from "@/pages/contact";
 
 function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
       <Route path="/about" component={About} />
-      <Route path="/contact" component={Contact} />
       <Route path="/portfolio/:slug" component={ProjectPage} />
       <Route component={NotFound} />
     </Switch>

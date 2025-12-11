@@ -51,8 +51,8 @@ export default function Hero() {
 
         <motion.div variants={item} className="mt-16 md:mt-24 max-w-xl flex flex-col gap-8">
            <div className="w-12 h-[1px] bg-primary/50"></div>
-           <p className="text-lg md:text-xl text-muted-foreground font-light leading-relaxed max-w-sm">
-            Goutham Rajasekaran is a multidisciplinary designer focused on creating digital experiences that resonate through clarity and emotion.
+           <p className="text-lg md:text-xl text-muted-foreground font-light leading-relaxed max-w-lg">
+            I am a product designer who turns enterprise complexity into clear, usable experiences — from plant-scale simulation tools to data platforms. My work focuses on measurable outcomes: adoption, efficiency, and usable delight.
           </p>
         </motion.div>
       </motion.div>

@@ -2,7 +2,7 @@ import { ArrowUpRight } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="px-6 md:px-12 py-24 border-t border-border/20">
+    <footer id="contact" className="px-6 md:px-12 py-24 border-t border-border/20">
       <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-12">
         <div className="max-w-2xl">
           <h2 className="text-5xl md:text-8xl font-display text-primary mb-8 leading-[0.9]">
