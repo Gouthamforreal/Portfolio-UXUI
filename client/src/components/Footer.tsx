@@ -1,8 +1,12 @@
-import { ArrowUpRight, Phone, Linkedin, Globe } from "lucide-react";
+import { ArrowUpRight, Phone, Linkedin, Globe, ArrowUp } from "lucide-react";
 
 export default function Footer() {
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   return (
-    <footer id="contact" className="px-6 md:px-12 py-24 border-t border-border/20">
+    <footer id="contact" className="px-6 md:px-12 py-24 border-t border-border/20 relative">
       <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-12">
         <div className="max-w-2xl">
           <h2 className="text-5xl md:text-8xl font-display text-primary mb-8 leading-[0.9]">
@@ -46,6 +50,14 @@ export default function Footer() {
           <p className="mt-4">© 2024 Goutham Rajasekaran. All rights reserved.</p>
         </div>
       </div>
+      
+      <button 
+        onClick={scrollToTop}
+        className="absolute bottom-8 right-6 md:right-12 p-4 bg-secondary/10 hover:bg-secondary/20 rounded-full transition-colors group"
+        aria-label="Scroll to top"
+      >
+        <ArrowUp className="w-6 h-6 text-primary group-hover:-translate-y-1 transition-transform" />
+      </button>
     </footer>
   );
 }

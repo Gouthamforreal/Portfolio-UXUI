@@ -1,14 +1,20 @@
 import Nav from "./Nav";
 import Footer from "./Footer";
-import { ReactNode } from "react";
+import { ReactNode, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Link } from "wouter";
+import { useLocation } from "wouter";
 
 interface LayoutProps {
   children: ReactNode;
 }
 
 export default function Layout({ children }: LayoutProps) {
+  const [location] = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [location]);
+
   return (
     <div className="bg-background min-h-screen flex flex-col text-foreground selection:bg-accent selection:text-accent-foreground">
       {/* Skip to Content Link for Accessibility */}
@@ -23,6 +29,7 @@ export default function Layout({ children }: LayoutProps) {
       <AnimatePresence mode="wait">
         <motion.main
           id="main-content"
+          key={location}
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}

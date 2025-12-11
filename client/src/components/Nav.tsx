@@ -23,7 +23,7 @@ export default function Nav() {
   };
 
   const links = [
-    { href: "/", label: "Work" },
+    { href: "/", label: "Home" },
     { href: "/about", label: "About" },
     { href: "#contact", label: "Contact", onClick: handleContactClick },
   ];
