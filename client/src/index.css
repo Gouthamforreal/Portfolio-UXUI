@@ -42,7 +42,7 @@
 }
 
 :root {
-  /* Strict Monochrome Palette for that "High Design" feel */
+  /* Strict Monochrome Palette with Replit Orange Accent */
   
   /* Background: Almost Black */
   --background: 0 0% 5%;
@@ -69,9 +69,9 @@
   --muted: 0 0% 20%;
   --muted-foreground: 0 0% 60%;
 
-  /* Accent: Subtle cool grey or a very specific color if needed, sticking to monochrome for now with a hint of warm grey for 'gold' feel if we want, but let's go stark white/grey */
-  --accent: 0 0% 100%;
-  --accent-foreground: 0 0% 0%;
+  /* Accent: Replit Orange #F26207 -> 14 93% 49% */
+  --accent: 14 93% 49%;
+  --accent-foreground: 0 0% 100%;
 
   /* Destructive */
   --destructive: 0 62% 30%;
@@ -80,7 +80,7 @@
   /* Borders */
   --border: 0 0% 15%;
   --input: 0 0% 15%;
-  --ring: 0 0% 100%;
+  --ring: 14 93% 49%;
 
   --radius: 0rem; 
 }
@@ -94,5 +94,10 @@
   }
   h1, h2, h3, h4, h5, h6 {
     @apply font-display;
+  }
+  
+  /* Utility for italic orange text */
+  .highlight-italic {
+    @apply italic text-accent;
   }
 }

@@ -35,7 +35,7 @@ export default function Services() {
             className="sticky top-32"
           >
             <h2 className="text-4xl md:text-5xl font-display text-primary mb-4">My Services</h2>
-            <p className="text-muted-foreground text-lg">My Expertise</p>
+            <p className="text-muted-foreground text-lg italic text-accent">My Expertise</p>
           </motion.div>
         </div>
         

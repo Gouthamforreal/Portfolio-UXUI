@@ -9,7 +9,9 @@ export default function Philosophy() {
   });
 
   const words = [
-    { text: "I think about", highlight: false },
+    { text: "I", highlight: false },
+    { text: "think", highlight: true, italic: true },
+    { text: "about", highlight: false },
     { text: "Return on Investment,", highlight: true },
     { text: "Vivid Solutions", highlight: true },
     { text: "and", highlight: false },
@@ -21,7 +23,7 @@ export default function Philosophy() {
       <div className="max-w-6xl w-full">
         <h2 className="flex flex-wrap gap-x-4 gap-y-2 md:gap-x-8 md:gap-y-4 text-4xl md:text-7xl font-display leading-[1.1]">
           {words.map((word, i) => (
-            <Word key={i} text={word.text} highlight={word.highlight} index={i} />
+            <Word key={i} text={word.text} highlight={word.highlight} italic={word.italic} index={i} />
           ))}
         </h2>
       </div>
@@ -29,7 +31,7 @@ export default function Philosophy() {
   );
 }
 
-function Word({ text, highlight, index }: { text: string; highlight: boolean; index: number }) {
+function Word({ text, highlight, italic, index }: { text: string; highlight: boolean; italic?: boolean; index: number }) {
   return (
     <motion.span
       initial={{ opacity: 0.1, y: 20 }}
@@ -40,7 +42,10 @@ function Word({ text, highlight, index }: { text: string; highlight: boolean; in
         ease: [0.16, 1, 0.3, 1] 
       }}
       viewport={{ margin: "-100px" }}
-      className={highlight ? "text-primary" : "text-muted-foreground"}
+      className={`
+        ${highlight ? "text-primary" : "text-muted-foreground"}
+        ${italic ? "italic text-accent" : ""}
+      `}
     >
       {text}
     </motion.span>

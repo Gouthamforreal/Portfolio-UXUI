@@ -33,7 +33,7 @@ export default function Nav() {
       "fixed top-0 left-0 w-full z-50 px-6 md:px-12 py-6 md:py-8 flex justify-between items-center transition-all duration-500",
       scrolled ? "mix-blend-difference py-4" : "mix-blend-normal bg-gradient-to-b from-background/50 to-transparent backdrop-blur-sm"
     )}>
-      <Link href="/" className="text-xl md:text-2xl font-display font-bold tracking-tighter hover:opacity-70 transition-opacity text-primary">
+      <Link href="/" className="text-xl md:text-2xl font-display font-bold tracking-tighter hover:opacity-70 transition-opacity text-accent mix-blend-difference">
         Goutham Rajasekaran
       </Link>
 
@@ -45,7 +45,7 @@ export default function Nav() {
               href={link.href}
               onClick={link.onClick}
               className={cn(
-                "text-xs md:text-sm font-mono tracking-widest uppercase transition-all duration-300 relative group text-primary opacity-60 hover:opacity-100 cursor-pointer"
+                "text-xs md:text-sm font-mono tracking-widest uppercase transition-all duration-300 relative group text-primary opacity-60 hover:opacity-100 cursor-pointer mix-blend-difference"
               )}
             >
               {link.label}
@@ -55,7 +55,7 @@ export default function Nav() {
               key={link.href} 
               href={link.href}
               className={cn(
-                "text-xs md:text-sm font-mono tracking-widest uppercase transition-all duration-300 relative group text-primary",
+                "text-xs md:text-sm font-mono tracking-widest uppercase transition-all duration-300 relative group text-primary mix-blend-difference",
                 location === link.href ? "opacity-100" : "opacity-60 hover:opacity-100"
               )}
             >
