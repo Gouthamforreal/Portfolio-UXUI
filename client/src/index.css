@@ -7,10 +7,10 @@
   --font-sans: 'Inter', sans-serif;
   --font-display: 'Playfair Display', serif;
 
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
   
   --color-background: hsl(var(--background));
   --color-foreground: hsl(var(--foreground));
@@ -42,46 +42,47 @@
 }
 
 :root {
-  /* Base Colors - Dark Theme Default */
-  /* Background: #0F172A -> 222 47% 11% */
-  --background: 222 47% 11%;
-  /* Foreground: #EDEDED -> 0 0% 93% */
-  --foreground: 0 0% 93%;
+  /* Strict Monochrome Palette for that "High Design" feel */
+  
+  /* Background: Almost Black */
+  --background: 0 0% 5%;
+  /* Foreground: Off-white */
+  --foreground: 0 0% 95%;
 
-  /* Card: Slightly lighter than background */
-  --card: 222 47% 14%;
-  --card-foreground: 0 0% 93%;
+  /* Card: Slightly lighter black */
+  --card: 0 0% 8%;
+  --card-foreground: 0 0% 95%;
 
   /* Popover */
-  --popover: 222 47% 11%;
-  --popover-foreground: 0 0% 93%;
+  --popover: 0 0% 5%;
+  --popover-foreground: 0 0% 95%;
 
   /* Primary: White */
   --primary: 0 0% 100%;
-  --primary-foreground: 222 47% 11%;
+  --primary-foreground: 0 0% 0%;
 
-  /* Secondary: Muted gray */
-  --secondary: 217 19% 27%;
-  --secondary-foreground: 0 0% 98%;
+  /* Secondary: Dark Grey */
+  --secondary: 0 0% 15%;
+  --secondary-foreground: 0 0% 100%;
 
   /* Muted */
-  --muted: 217 19% 27%;
-  --muted-foreground: 215 20% 65%;
+  --muted: 0 0% 20%;
+  --muted-foreground: 0 0% 60%;
 
-  /* Accent: #FF7A59 -> 12 100% 68% */
-  --accent: 12 100% 68%;
-  --accent-foreground: 222 47% 11%;
+  /* Accent: Subtle cool grey or a very specific color if needed, sticking to monochrome for now with a hint of warm grey for 'gold' feel if we want, but let's go stark white/grey */
+  --accent: 0 0% 100%;
+  --accent-foreground: 0 0% 0%;
 
   /* Destructive */
   --destructive: 0 62% 30%;
   --destructive-foreground: 0 0% 98%;
 
   /* Borders */
-  --border: 217 19% 27%;
-  --input: 217 19% 27%;
-  --ring: 12 100% 68%;
+  --border: 0 0% 15%;
+  --input: 0 0% 15%;
+  --ring: 0 0% 100%;
 
-  --radius: 0rem; /* Sharp edges for this brutalist/editorial look */
+  --radius: 0rem; 
 }
 
 @layer base {
