@@ -1,0 +1,24 @@
+
+> rest-express@1.0.0 build
+> tsx script/build.ts
+
+building client...
+vite v7.1.12 building for production...
+transforming...
+✓ 2180 modules transformed.
+rendering chunks...
+[meta-images] no Replit deployment domain found, skipping meta tag updates
+computing gzip size...
+../dist/public/index.html                                                      2.06 kB │ gzip:   0.74 kB
+../dist/public/assets/fashion_ecommerce_website_mockup--8bUhj6M.png          707.54 kB
+../dist/public/assets/dark_mode_fintech_dashboard_mockup-DAWar8Wu.png        917.43 kB
+../dist/public/assets/travel_mobile_app_interface_mockup-CdAQgpsn.png      1,245.90 kB
+../dist/public/assets/ai_analytics_platform_interface_mockup-CIg5yQLC.png  1,253.23 kB
+../dist/public/assets/index-CVFp1hNX.css                                      99.28 kB │ gzip:  16.31 kB
+../dist/public/assets/index-BJzFH84B.js                                      463.90 kB │ gzip: 149.70 kB
+✓ built in 1.10s
+building server...
+
+  dist/index.cjs  827.0kb
+
+⚡ Done in 28ms
