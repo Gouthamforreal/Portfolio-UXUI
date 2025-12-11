@@ -1,0 +1,56 @@
+You are building a production-ready, original portfolio website visually and functionally inspired by https://www.shchebet.design/ (large typographic hero, minimal navigation, image-centered project gallery, subtle animations). Produce a complete Next.js + Tailwind CSS project with Framer Motion for animations and pragmatic accessibility and SEO. Do NOT copy images or text from the referenced site; create original placeholders and assets.
+
+Deliverables (must output code files and README):
+1. Project stack & setup
+   - Next.js (latest), React, Tailwind CSS, Framer Motion.
+   - Use TypeScript.
+   - Tailwind config + recommended PostCSS if needed.
+   - Provide `package.json`, `tsconfig.json`, and a clear README with one-click Replit deploy instructions and environment variables list.
+
+2. Pages & components
+   - `pages/index.tsx` (or app layout): Hero + intro + portfolio preview + footer.
+   - `pages/portfolio/[slug].tsx`: Case study template (image header, project description, role, tools, gallery, link to live).
+   - `pages/about.tsx`: short bio, skills, services list, downloadable CV (link to sample file), location, contact email.
+   - `pages/contact.tsx`: contact form that posts to `/api/contact` and validates input; serverless handler that sends an email using a configurable env var (e.g., SMTP/SendGrid placeholder).
+   - Components: `Nav`, `Hero`, `ProjectCard`, `ProjectsGallery` (scrollable/carousel behavior), `Lightbox`, `Footer`, `Meta` (SEO head component).
+   - Provide a simple Headless CMS simulation: `data/projects.ts` with sample project objects (title, short, full description, images, tags, liveUrl).
+
+3. Visual & interaction details (implement these exactly)
+   - Hero: oversized, multi-line typography; animate line-by-line entrance and slight letter tracking using Framer Motion. Include repeated/animated tagline transitions.
+   - Projects gallery: image-first cards laid out in a responsive grid; add horizontal scroll or carousel behavior on smaller screens, with prev/next arrows and swipe support.
+   - Hover & focus states: subtle scale, shadow, and CSS-backed underline for links; accessible focus outlines.
+   - Lightbox/Case Study: images open fullscreen overlay with left/right navigation and keyboard support (arrow keys + ESC).
+   - Micro-interactions: animated nav highlight on scroll, animated loading skeleton for images, and small reveal animations for sections.
+
+4. Styling & assets
+   - Tailwind utility-first styles, with a small custom theme: neutral/dark background, 1–2 accent colors. Provide exact hex suggestions (e.g., `#0F172A` background, `#EDEDED` text, accent `#FF7A59`), but allow easy config in `tailwind.config.js`.
+   - Recommended fonts (Google-hosted): a bold display (eg. "Playfair Display" or "Noe Display") and a neutral sans for body (eg. "Inter"). Include font preconnect and loading prioritization.
+   - Image handling: use Next/Image with `priority` on hero; responsive `sizes`; automatic lazy loading for gallery images.
+
+5. SEO, accessibility & performance
+   - Meta tags (title, description, open graph images).
+   - ARIA attributes where appropriate, keyboard navigation, skip-link.
+   - Lighthouse target: >90 for performance and accessibility on desktop for the sample site.
+   - Provide a short checklist in README for achieving and testing performance/a11y.
+
+6. Testing & CI
+   - Basic unit tests for components (Jest + React Testing Library) with 3 example tests.
+   - Provide `npm run build` and `npm run start` scripts and instructions for local and Replit deploy.
+
+7. Final notes & extras
+   - Include a lightweight analytics stub (privacy-first) that can be toggled off via env var.
+   - Add a `content/` folder with sample markdown for case studies and a script that converts to JSON for the site.
+   - Provide a ready-to-edit `data/projects.ts` with 4 sample projects (titles, descriptions, placeholder images).
+   - Include `README.md` that documents file structure, how to replace sample content, how to configure email env, and a step-by-step Replit/Netlify/Vercel deploy process.
+
+Non-functional constraints:
+- Keep bundle small (avoid heavy UI libraries).
+- Use only MIT/Permissive-licensed helper libraries.
+- Ensure no copyrighted images or copied text; use programmatic placeholders and open-license demo images.
+
+Output required:
+1. A full project scaffold in code files.
+2. A concise commit-style summary of what you created and where to edit the copy/assets.
+3. A HOWTO short section in README showing how to change colors, fonts, and add projects.
+
+Do this now and output the project files and README content in the Replit editor format.
